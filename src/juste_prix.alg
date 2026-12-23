@@ -11,10 +11,27 @@
         <item code="1#NOMBRE#a" algoitem="a EST_DU_TYPE NOMBRE"/>
         <item code="1#NOMBRE#b" algoitem="b EST_DU_TYPE NOMBRE"/>
         <item code="1#NOMBRE#x" algoitem="x EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#niveau" algoitem="niveau EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#borne" algoitem="borne EST_DU_TYPE NOMBRE"/>
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
-        <item code="5#a#ALGOBOX_ALEA_ENT(1,100)#pasliste" algoitem="a PREND_LA_VALEUR ALGOBOX_ALEA_ENT(1,100)"/>
+        <item code="4#Choisis un niveau : 1 (de 1 à 10), 2 (de 1 à 100), 3 (de 1 à 1000)#1" algoitem="AFFICHER &quot;Choisis un niveau : 1 (de 1 à 10), 2 (de 1 à 100), 3 (de 1 à 1000)&quot;"/>
+        <item code="2#niveau#pasliste" algoitem="LIRE niveau"/>
+        <item code="5#borne#100#pasliste" algoitem="borne PREND_LA_VALEUR 100"/>
+        <item code="6#niveau==1" algoitem="SI (niveau==1) ALORS">
+            <item code="7#debutsi" algoitem="DEBUT_SI"/>
+            <item code="5#borne#10#pasliste" algoitem="borne PREND_LA_VALEUR 10"/>
+            <item code="8#finsi" algoitem="FIN_SI"/>
+        </item>
+        <item code="6#niveau==3" algoitem="SI (niveau==3) ALORS">
+            <item code="7#debutsi" algoitem="DEBUT_SI"/>
+            <item code="5#borne#1000#pasliste" algoitem="borne PREND_LA_VALEUR 1000"/>
+            <item code="8#finsi" algoitem="FIN_SI"/>
+        </item>
+        <item code="5#a#ALGOBOX_ALEA_ENT(1,borne)#pasliste" algoitem="a PREND_LA_VALEUR ALGOBOX_ALEA_ENT(1,borne)"/>
         <item code="5#x#1#pasliste" algoitem="x PREND_LA_VALEUR 1"/>
+        <item code="4#Devine le nombre entre 1 et #0" algoitem="AFFICHER &quot;Devine le nombre entre 1 et &quot;"/>
+        <item code="3#borne#1#pasliste" algoitem="AFFICHER borne"/>
         <item code="2#b#pasliste" algoitem="LIRE b"/>
         <item code="15#b!=a et x&lt;10" algoitem="TANT_QUE (b!=a et x&lt;10) FAIRE">
             <item code="16#debuttantque" algoitem="DEBUT_TANT_QUE"/>
