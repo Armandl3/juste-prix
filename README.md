@@ -2,55 +2,55 @@
 
 # 
 
-# \## Contexte
+## Contexte
 
-# Projet réalisé dans le cadre d'un TP pour apprendre à  utiliser Git et GitHub
+Projet réalisé dans le cadre d'un TP pour apprendre à  utiliser Git et GitHub
 
-# dans le but de suivre l'évolution d'un programme tout au long de son développement.
-
-# 
-
-# \## Objectifs
-
-# \- Programmer un jeu simple en AlgoBox
-
-# \- Suivre chaque étape du développement avec des commits Git
-
-# \- Documenter le projet
+dans le but de suivre l'évolution d'un programme tout au long de son développement.
 
 # 
 
-# \## Fonctionnalités
+## Objectifs
 
-# \- L'ordinateur choisit un nombre au hasard
+- Programmer un jeu simple en AlgoBox
 
-# \- Le joueur propose des nombres et reçoit les indices « C'est plus » / « C'est moins »
+- Suivre chaque étape du développement avec des commits Git
 
-# \- Compteur du nombre d'essais
-
-# \- Limite de 10 essais (« Perdu ! » + affichage de la solution)
-
-# \- 3 niveaux de difficulté : 1 à 10, 1 à 100, 1 à 1000
+- Documenter le projet
 
 # 
 
-# \## Technologies utilisées
+## Fonctionnalités
 
-# \- AlgoBox
+- L'ordinateur choisit un nombre au hasard
 
-# \- Git et GitHub
+- Le joueur propose des nombres et reçoit les indices « C'est plus » / « C'est moins »
+
+- Compteur du nombre d'essais
+
+- Limite de 10 essais (« Perdu ! » + affichage de la solution)
+
+- 3 niveaux de difficulté : 1 à 10, 1 à 100, 1 à 1000
 
 # 
 
-# \## Comment ouvrir et exécuter le programme
+## Technologies utilisées
 
-# 1\. Installer AlgoBox 
+- AlgoBox
 
-# 2\. Télécharger le dépôt et le décompresser
+- Git et GitHub
 
-# 3\. Dans AlgoBox : Fichier → Ouvrir → `src/juste\_prix.alg`
+# 
 
-# 4\. Cliquer sur « Tester l'algorithme » puis sur « Lancer l'algorithme »
+## Comment ouvrir et exécuter le programme
 
-# 5\. Choisir un niveau, puis proposer des nombres jusqu'à trouver la solution
+ 1. Installer AlgoBox 
+
+ 2. Télécharger le dépôt et le décompresser
+
+ 3. Dans AlgoBox : Fichier → Ouvrir → `src/juste\_prix.alg`
+
+ 4. Cliquer sur « Tester l'algorithme » puis sur « Lancer l'algorithme »
+
+ 5. Choisir un niveau, puis proposer des nombres jusqu'à trouver la solution
 
