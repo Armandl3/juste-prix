@@ -1,4 +1,4 @@
-# \# Juste Prix – AlgoBox
+# Juste Prix – AlgoBox
 
 # 
 
