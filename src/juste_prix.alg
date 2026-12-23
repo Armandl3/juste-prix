@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="AFFICHER x" texte=""/>
+    <description courant="AFFICHER &quot; essais&quot;" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctetat="inactif" fctcode=""/>
     <F2 F2etat="inactif" F2lignes="" F2defaut="" F2para=""/>
@@ -14,6 +14,7 @@
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="5#a#ALGOBOX_ALEA_ENT(1,100)#pasliste" algoitem="a PREND_LA_VALEUR ALGOBOX_ALEA_ENT(1,100)"/>
+        <item code="5#x#1#pasliste" algoitem="x PREND_LA_VALEUR 1"/>
         <item code="2#b#pasliste" algoitem="LIRE b"/>
         <item code="15#b!=a" algoitem="TANT_QUE (b!=a) FAIRE">
             <item code="16#debuttantque" algoitem="DEBUT_TANT_QUE"/>
@@ -31,10 +32,9 @@
             <item code="5#x#x+1#pasliste" algoitem="x PREND_LA_VALEUR x+1"/>
             <item code="17#fintantque" algoitem="FIN_TANT_QUE"/>
         </item>
-        <item code="3#a#1#pasliste" algoitem="AFFICHER a"/>
-        <item code="4#nb d'essais#0" algoitem="AFFICHER &quot;nb d'essais&quot;"/>
-        <item code="4#  #0" algoitem="AFFICHER &quot;  &quot;"/>
+        <item code="4#Bravo ! Nombre trouvé en #0" algoitem="AFFICHER &quot;Bravo ! Nombre trouvé en &quot;"/>
         <item code="3#x#0#pasliste" algoitem="AFFICHER x"/>
+        <item code="4# essais#1" algoitem="AFFICHER &quot; essais&quot;"/>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
